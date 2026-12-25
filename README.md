@@ -56,7 +56,7 @@ cd ~/.hyppuccin
 ./install.sh             # do it, then reboot
 ```
 
-Or take the ISO from [hyppuccin.org](https://hyppuccin.org/#download). Its desktop is 2.0, and [your first update](https://hyppuccin.org/manual.html#update-first) brings in the newest.
+Or take the ISO from [hyppuccin.org](https://hyppuccin.org/#download).
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/bearenbey/hyppuccin/main/screenshots/apps.png" alt="hyppuccin's own apps in three terminals: Files with two panes, a note about coffee in Notes, and Music playing a song" width="100%">
