@@ -22,7 +22,7 @@
 <img src="https://img.shields.io/badge/%20-f38ba8?style=flat-square" alt="red">
 <img src="https://img.shields.io/badge/%20-eba0ac?style=flat-square" alt="maroon">
 <img src="https://img.shields.io/badge/%20-fab387?style=flat-square" alt="peach">
-<img src="https://img.shields.io/badge/%20-f9e2af?style=flat-square" alt="yellow">a
+<img src="https://img.shields.io/badge/%20-f9e2af?style=flat-square" alt="yellow">
 <img src="https://img.shields.io/badge/%20-a6e3a1?style=flat-square" alt="green">
 <img src="https://img.shields.io/badge/%20-94e2d5?style=flat-square" alt="teal">
 <img src="https://img.shields.io/badge/%20-89dceb?style=flat-square" alt="sky">
