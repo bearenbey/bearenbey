@@ -3,7 +3,7 @@
 # 🌸 hyppuccin
 
 **A soft, frosted Hyprland desktop on plain Arch Linux.**<br>
-100 themes, and one file that styles every app.
+50 themes, and one file that styles every app.
 
 <a href="https://hyppuccin.org"><img src="https://img.shields.io/badge/hyppuccin.org-download-cba6f7?style=for-the-badge&labelColor=1e1e2e" alt="Download at hyppuccin.org"></a>
 <a href="https://github.com/bearenbey/hyppuccin"><img src="https://img.shields.io/badge/source-GitHub-89b4fa?style=for-the-badge&labelColor=1e1e2e&logo=github&logoColor=89b4fa" alt="Source on GitHub"></a>
@@ -22,7 +22,7 @@
 <img src="https://img.shields.io/badge/%20-f38ba8?style=flat-square" alt="red">
 <img src="https://img.shields.io/badge/%20-eba0ac?style=flat-square" alt="maroon">
 <img src="https://img.shields.io/badge/%20-fab387?style=flat-square" alt="peach">
-<img src="https://img.shields.io/badge/%20-f9e2af?style=flat-square" alt="yellow">
+<img src="https://img.shields.io/badge/%20-f9e2af?style=flat-square" alt="yellow">a
 <img src="https://img.shields.io/badge/%20-a6e3a1?style=flat-square" alt="green">
 <img src="https://img.shields.io/badge/%20-94e2d5?style=flat-square" alt="teal">
 <img src="https://img.shields.io/badge/%20-89dceb?style=flat-square" alt="sky">
@@ -38,7 +38,8 @@ hyppuccin starts in Catppuccin Mocha. Change one file, `rice.toml`, and every ap
 follows: Hyprland, the bar, kitty, Neovim, GTK and Qt, the lock screen, the boot splash.
 
 - 🧊 **Frosted glass** on the bar, the drawers, the menus and the terminal.
-- 🎨 **100 themes**, dark and light, and a theme maker for your own.
+- 🎨 **50 themes**, 25 dark and 25 light, and a theme maker for your own.
+- 🗃️ **Small apps of its own.** Files, Notes, Music, Videos and Logs in the terminal, and a viewer for pictures and PDFs.
 - ⚙️ **A settings app.** Every change lands in `rice.toml` and shows at once.
 - 🔄 **Updates that keep your settings.** `hyppuccin update` brings in what's new; what you changed stays yours.
 - 💿 **An ISO.** Try it from a USB stick, and install it when you're ready.
@@ -55,7 +56,12 @@ cd ~/.hyppuccin
 ./install.sh             # do it, then reboot
 ```
 
-Or take the ISO from [hyppuccin.org](https://hyppuccin.org/#download).
+Or take the ISO from [hyppuccin.org](https://hyppuccin.org/#download). Its desktop is 2.0, and [your first update](https://hyppuccin.org/manual.html#update-first) brings in the newest.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bearenbey/hyppuccin/main/screenshots/apps.png" alt="hyppuccin's own apps in three terminals: Files with two panes, a note about coffee in Notes, and Music playing a song" width="100%">
+  <br><sub>Files, Notes and Music.</sub>
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/bearenbey/hyppuccin/main/screenshots/lockscreen.png" alt="The hyppuccin lock screen: the mug over the clock, the date and the password field" width="100%">
